@@ -13,7 +13,7 @@ I work remotely with clients in Australia, the USA and Switzerland. This is wher
 
 **Featured repo**
 
-- business-website-skill A Claude skill that builds a premium demo website for any local business, like a vet clinic, dental practice or HVAC company. It plans a unique design, writes the copy, handles SEO and adds animations, then tests the site on desktop and mobile.
+- business-website-skill: A Claude skill that builds a premium demo website for any local business, like a vet clinic, dental practice or HVAC company. It plans a unique design, writes the copy, handles SEO and adds animations, then tests the site on desktop and mobile.
 
 More skills coming soon.
 
